@@ -1,2 +1,3 @@
 - [ ] Difficulty in computer mode by using MinMax Algorithm
-- [ ] Themes that user can use
+- [ ] Themes that user can choose from
+- [ ] Cross animation to show winning pattern
