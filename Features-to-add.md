@@ -1,0 +1,2 @@
+- [ ] Difficulty in computer mode by using MinMax Algorithm
+- [ ] Themes that user can use
