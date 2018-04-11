@@ -1,0 +1,6 @@
+- [x] User should be able to select ‘x’ or ‘o’
+- [x] User should be able to reset board
+- [x] User should be able to see the scoreboard
+- [x] User should be able to increase the size of the board from 3 to 5
+- [x] User should be able to play alone
+- [x] User should be able to play against another human player
