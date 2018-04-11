@@ -1,0 +1,5 @@
+- [x] User should be able to select 'x' or 'o'
+- [x] User should be able to reset board
+- [x] User should be able to see the scoreboard
+- [x] User should be able to play with another user by taking turns
+- [x] User should be able to play against COM. If this is implemented, the user must be able to choose if the game is against COM or another player.
